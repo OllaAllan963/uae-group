@@ -1,0 +1,13 @@
+.toast-container {
+  transition: all 0.3s ease-in-out;
+  max-width: 400px;
+}
+
+/* Center at bottom for small screens */
+@media (max-width: 768px) {
+  .toast-container {
+    right: 50% !important;
+    left: 50% !important;
+    transform: translateX(-50%);
+  }
+}
